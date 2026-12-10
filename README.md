@@ -1,13 +1,13 @@
-<div align="center">
-  
-## 🏆 교내 IT경진대회 최우수상 수상작
+<div>
+🏆 교내 IT경진대회 최우수상 수상작
 </div>
 
+# 입시도우미 수룡이🐉🔮
+
 <p align="center">
-  <img src="입시도우미%20수룡이.png" alt="입시도우미 수룡이" width="400">
+  <img src="입시도우미%20수룡이.png" alt="입시도우미 수룡이" width="200">
 </p>
 
-# 입시도우미 수룡이🐉🔮
 데이터 전처리, 검색 및 답변 생성 등 보다 상세한 과정은 [자료(PDF)](./suryongbot_presentation.pdf)를 참고해 주세요.
 
 ## 프로젝트 소개
